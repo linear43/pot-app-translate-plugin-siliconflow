@@ -1,4 +1,4 @@
-# pot-app-weather-plugin-heweather
+# pot-app-translate-plugin-siliconflow
 和风天气插件 - 一个为 pot-app 开发的天气查询插件
 
 ## 简介
