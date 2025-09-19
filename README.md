@@ -1,5 +1,4 @@
 # pot-app-translate-plugin-siliconflow
-和风天气插件 - 一个为 pot-app 开发的天气查询插件
 
 ## 简介
 这是一个基于硅基流动 API的翻译插件，支持多语言翻译，提供高质量的翻译结果。
