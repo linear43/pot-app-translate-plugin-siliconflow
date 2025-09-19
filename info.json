@@ -1,0 +1,52 @@
+{
+  "id": "plugin.com.linear43.siliconflow",
+  "plugin_type": "translate",
+  "icon": "siliconflow.svg",
+  "display": "硅基流动",
+  "homepage": "https://github.com/linear43/pot-app-translate-plugin-siliconflow",
+  "needs": [
+    {
+      "key": "model",
+      "display": "模型选择",
+      "type": "select",
+      "options": {
+        "Qwen/Qwen3-8B": "Qwen3-8B",
+        "tencent/Hunyuan-MT-7B": "Hunyuan-MT-7B"
+      },
+      "default": "Qwen3-8B"
+    },
+    {
+      "key": "apiKey",
+      "display": "API密钥",
+      "type": "input"
+    }
+  ],
+  "language": {
+    "auto": "auto",
+    "zh_cn": "zh",
+    "zh_tw": "zh_HANT",
+    "en": "en",
+    "ja": "ja",
+    "ko": "ko",
+    "fr": "fr",
+    "es": "es",
+    "ru": "ru",
+    "de": "de",
+    "it": "it",
+    "tr": "tr",
+    "pt_pt": "pt",
+    "pt_br": "pt",
+    "vi": "vi",
+    "id": "id",
+    "th": "th",
+    "ms": "ms",
+    "ar": "ar",
+    "hi": "hi",
+    "mn_cy": "mn",
+    "mn_mo": "mn",
+    "km": "km",
+    "nb_no": "no",
+    "nn_no": "no",
+    "fa": "fa"
+  }
+}
